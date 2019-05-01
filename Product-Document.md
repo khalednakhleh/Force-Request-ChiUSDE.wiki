@@ -15,7 +15,7 @@
 ![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/admin_Req_exp.jpg)
 
 ## 2. Filtered View
-### The admin can filter the requests from either the semester view, or the State view. This will either hide/unhide each of the requests in all the courses, for easier view.
+### The admin can filter the requests from either the semester view, or the State view. This will either hide/unhide each of the requests in all the courses, for easier view. The list can also be sorted by clicking against each of the titles in the grey Row. 
 ![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/admin_filters.jpg)
 
 ## 3. Student Details
@@ -23,7 +23,7 @@
 ![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/admin_studentname.jpg)
 
 ## 4. Request Details
-### Clicking on Details next to any request will show all details related to the Request, including Student Details, Notes by student, previous admin notes and the admin priority assigned.
+### Clicking on Details next to any request will show all details related to the Request, including Student Details, Notes by student, previous admin notes and the admin priority assigned. If any student is marked as Unverified, it means the details provided by them during sign up did not match the entry in TAMU directory. 
 ![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/admin_details.jpg)
 
 **4.1. Admin Notes:** The admin can add new notes regarding the request in this page.
@@ -71,5 +71,34 @@
 ## 5. Edit Email Template
 ### Upon clicking Edit Email Template, the page goes to a editable text box. This feature will allow the Admin to set an email template. This is useful to change, if they have to send bulk messages, without having to edit for each email.
 ![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/admin_EmailTempl.jpg)
+
+
+# STUDENT SIGNUP
+### A student can signup onto the Force Request system by clicking the Sign up on the landing page of the application. This will direct them to a form, which requires name, UIN, major and password. The details here should match with the entry in TAMU directory. If there is a mismatch, the student will be marked as Unverified in the admin view.
+![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/stu_signup.jpg)
+
+### The Student will receive an email with a URL confirmation. Once they click on this URL, it will redirect them to the landing page and confirm their registration. The student can now login to the Force Request System.
+![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/stu_reg_conf.jpg)
+
+
+# STUDENT DASHBOARD
+### Once a student logs in, their Dashboard will show all their previous requests and their state. They can create a new request or update their profile from here.
+![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/stu_dashboard.jpg)
+
+## 1. New Force Request
+### Once student wants to create a new request, the form page is already populated with Data from his signup. He will need to update the course number, section and any notes for the Admin that they wish to convey. This request will appear in the admin page, and their dashboard will be updated too. They will get an email confirmation for this request. 
+![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/stu_newreq.jpg)
+
+## 2. Edit or Delete Force Request
+### The student can change their priority of request or Delete it back from their dashboard. This can be done only before their request moves to an approved state.
+![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/stu_edit.jpg)
+
+## 3. View Your Profile
+### The student can update any details by clicking the View Profile and change any details therein.
+![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/stu_update.jpg)
+
+## 4. Change Your Password
+### Old Password can be replaced by a new password for logging onto the Force Request Application.
+![](https://github.com/khalednakhleh/Force-Request-ChiUSDE/blob/master/documentation/Screenshots/stu_changepwd.jpg)
 
 ***
